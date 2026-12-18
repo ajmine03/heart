@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>shova-heart</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: #000000;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    video {
+      width: 100vw;
+      height: 100dvh;
+      display: block;
+      object-fit: contain;
+      background: #000000;
+      filter: contrast(1.14) saturate(1.22);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <video autoplay loop muted playsinline preload="auto">
+    <source src="video/shova_heart.mp4" type="video/mp4" />
+  </video>
+</body>
+</html>
